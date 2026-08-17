@@ -1,0 +1,674 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000000000000000000001 /* LongScreenshotApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000001 /* LongScreenshotApp.swift */; };
+		100000000000000000000002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000002 /* AppDelegate.swift */; };
+		100000000000000000000003 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000003 /* AppEnvironment.swift */; };
+		100000000000000000000004 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000004 /* AppRouter.swift */; };
+		100000000000000000000005 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000005 /* HomeView.swift */; };
+		100000000000000000000006 /* AppStatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000006 /* AppStatusCard.swift */; };
+		100000000000000000000007 /* CaptureStatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000007 /* CaptureStatusCard.swift */; };
+		100000000000000000000008 /* LoginItemStatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000008 /* LoginItemStatusCard.swift */; };
+		100000000000000000000009 /* LoginItemStatusPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000009 /* LoginItemStatusPresentation.swift */; };
+		10000000000000000000000A /* ShortcutPreviewCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000A /* ShortcutPreviewCard.swift */; };
+		10000000000000000000000B /* LoginItemStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000B /* LoginItemStatus.swift */; };
+		10000000000000000000000C /* LoginItemServicing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000C /* LoginItemServicing.swift */; };
+		10000000000000000000000D /* SMAppServiceLoginItemService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000D /* SMAppServiceLoginItemService.swift */; };
+		10000000000000000000000E /* WindowAccessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000E /* WindowAccessor.swift */; };
+		10000000000000000000000F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000F /* Assets.xcassets */; };
+		100000000000000000000010 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000010 /* AppKit.framework */; };
+		100000000000000000000011 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000011 /* SwiftUI.framework */; };
+		100000000000000000000012 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000012 /* ServiceManagement.framework */; };
+		100000000000000000000013 /* OSLog.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000013 /* OSLog.framework */; };
+		100000000000000000000014 /* LoginItemRegistrationPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000014 /* LoginItemRegistrationPolicyTests.swift */; };
+		100000000000000000000015 /* LoginItemStatePresentationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000015 /* LoginItemStatePresentationTests.swift */; };
+		100000000000000000000016 /* SMAppServiceStatusMappingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000016 /* SMAppServiceStatusMappingTests.swift */; };
+		100000000000000000000017 /* AppEnvironmentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000017 /* AppEnvironmentTests.swift */; };
+		100000000000000000000018 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000018 /* XCTest.framework */; };
+		100000000000000000000019 /* LongScreenshotUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000019 /* LongScreenshotUITests.swift */; };
+		10000000000000000000001A /* XCTest.framework in UI Test Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000018 /* XCTest.framework */; };
+		10000000000000000000001B /* AutomaticLoginItemRegistrationStoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000024 /* AutomaticLoginItemRegistrationStoring.swift */; };
+		10000000000000000000001C /* UserDefaultsAutomaticLoginItemRegistrationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000025 /* UserDefaultsAutomaticLoginItemRegistrationStore.swift */; };
+		10000000000000000000001D /* GlobalHotKeyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000026 /* GlobalHotKeyService.swift */; };
+		10000000000000000000001E /* GlobalHotKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000027 /* GlobalHotKey.swift */; };
+		10000000000000000000001F /* GlobalHotKeyRegistering.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000028 /* GlobalHotKeyRegistering.swift */; };
+		100000000000000000000020 /* GlobalHotKeyStoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000029 /* GlobalHotKeyStoring.swift */; };
+		100000000000000000000021 /* NativeGlobalHotKeyRegistrar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002A /* NativeGlobalHotKeyRegistrar.swift */; };
+		100000000000000000000022 /* UserDefaultsGlobalHotKeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002B /* UserDefaultsGlobalHotKeyStore.swift */; };
+		100000000000000000000023 /* ShortcutRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002C /* ShortcutRecorder.swift */; };
+		100000000000000000000024 /* GlobalHotKeyServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002D /* GlobalHotKeyServiceTests.swift */; };
+		100000000000000000000025 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002E /* Carbon.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		300000000000000000000001 /* Proxy for LongScreenshot target */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 400000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 500000000000000000000001;
+			remoteInfo = LongScreenshot;
+		};
+		300000000000000000000002 /* Proxy for LongScreenshot target */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 400000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 500000000000000000000001;
+			remoteInfo = LongScreenshot;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		200000000000000000000001 /* LongScreenshotApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LongScreenshotApp.swift; sourceTree = "<group>"; };
+		200000000000000000000002 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		200000000000000000000003 /* AppEnvironment.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		200000000000000000000004 /* AppRouter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		200000000000000000000005 /* HomeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		200000000000000000000006 /* AppStatusCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppStatusCard.swift; sourceTree = "<group>"; };
+		200000000000000000000007 /* CaptureStatusCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CaptureStatusCard.swift; sourceTree = "<group>"; };
+		200000000000000000000008 /* LoginItemStatusCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginItemStatusCard.swift; sourceTree = "<group>"; };
+		200000000000000000000009 /* LoginItemStatusPresentation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginItemStatusPresentation.swift; sourceTree = "<group>"; };
+		20000000000000000000000A /* ShortcutPreviewCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ShortcutPreviewCard.swift; sourceTree = "<group>"; };
+		20000000000000000000000B /* LoginItemStatus.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginItemStatus.swift; sourceTree = "<group>"; };
+		20000000000000000000000C /* LoginItemServicing.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginItemServicing.swift; sourceTree = "<group>"; };
+		20000000000000000000000D /* SMAppServiceLoginItemService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SMAppServiceLoginItemService.swift; sourceTree = "<group>"; };
+		20000000000000000000000E /* WindowAccessor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WindowAccessor.swift; sourceTree = "<group>"; };
+		20000000000000000000000F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		200000000000000000000010 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		200000000000000000000011 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		200000000000000000000012 /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		200000000000000000000013 /* OSLog.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OSLog.framework; path = System/Library/Frameworks/OSLog.framework; sourceTree = SDKROOT; };
+		200000000000000000000014 /* LoginItemRegistrationPolicyTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginItemRegistrationPolicyTests.swift; sourceTree = "<group>"; };
+		200000000000000000000015 /* LoginItemStatePresentationTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginItemStatePresentationTests.swift; sourceTree = "<group>"; };
+		200000000000000000000016 /* SMAppServiceStatusMappingTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SMAppServiceStatusMappingTests.swift; sourceTree = "<group>"; };
+		200000000000000000000017 /* AppEnvironmentTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppEnvironmentTests.swift; sourceTree = "<group>"; };
+		200000000000000000000018 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = System/Library/Frameworks/XCTest.framework; sourceTree = SDKROOT; };
+		200000000000000000000019 /* LongScreenshotUITests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LongScreenshotUITests.swift; sourceTree = "<group>"; };
+		200000000000000000000020 /* LongScreenshot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LongScreenshot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000021 /* LongScreenshotTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LongScreenshotTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000022 /* LongScreenshotUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LongScreenshotUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000023 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		200000000000000000000024 /* AutomaticLoginItemRegistrationStoring.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AutomaticLoginItemRegistrationStoring.swift; sourceTree = "<group>"; };
+		200000000000000000000025 /* UserDefaultsAutomaticLoginItemRegistrationStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserDefaultsAutomaticLoginItemRegistrationStore.swift; sourceTree = "<group>"; };
+		200000000000000000000026 /* GlobalHotKeyService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyService.swift; sourceTree = "<group>"; };
+		200000000000000000000027 /* GlobalHotKey.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlobalHotKey.swift; sourceTree = "<group>"; };
+		200000000000000000000028 /* GlobalHotKeyRegistering.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyRegistering.swift; sourceTree = "<group>"; };
+		200000000000000000000029 /* GlobalHotKeyStoring.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyStoring.swift; sourceTree = "<group>"; };
+		20000000000000000000002A /* NativeGlobalHotKeyRegistrar.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NativeGlobalHotKeyRegistrar.swift; sourceTree = "<group>"; };
+		20000000000000000000002B /* UserDefaultsGlobalHotKeyStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserDefaultsGlobalHotKeyStore.swift; sourceTree = "<group>"; };
+		20000000000000000000002C /* ShortcutRecorder.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ShortcutRecorder.swift; sourceTree = "<group>"; };
+		20000000000000000000002D /* GlobalHotKeyServiceTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyServiceTests.swift; sourceTree = "<group>"; };
+		20000000000000000000002E /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		600000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000010 /* AppKit.framework in Frameworks */,
+				100000000000000000000011 /* SwiftUI.framework in Frameworks */,
+				100000000000000000000012 /* ServiceManagement.framework in Frameworks */,
+				100000000000000000000013 /* OSLog.framework in Frameworks */,
+				100000000000000000000025 /* Carbon.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		600000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000018 /* XCTest.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		600000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10000000000000000000001A /* XCTest.framework in UI Test Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		700000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000002 /* App */,
+				700000000000000000000003 /* Features */,
+				700000000000000000000004 /* Core */,
+				700000000000000000000005 /* Platform */,
+				700000000000000000000006 /* Resources */,
+				700000000000000000000007 /* LongScreenshotTests */,
+				700000000000000000000008 /* LongScreenshotUITests */,
+				700000000000000000000009 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		700000000000000000000002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000001 /* LongScreenshotApp.swift */,
+				200000000000000000000002 /* AppDelegate.swift */,
+				200000000000000000000003 /* AppEnvironment.swift */,
+				200000000000000000000004 /* AppRouter.swift */,
+				200000000000000000000026 /* GlobalHotKeyService.swift */,
+				200000000000000000000023 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		700000000000000000000003 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000000000A /* Home */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		70000000000000000000000A /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000005 /* HomeView.swift */,
+				200000000000000000000006 /* AppStatusCard.swift */,
+				200000000000000000000007 /* CaptureStatusCard.swift */,
+				200000000000000000000008 /* LoginItemStatusCard.swift */,
+				200000000000000000000009 /* LoginItemStatusPresentation.swift */,
+				20000000000000000000000A /* ShortcutPreviewCard.swift */,
+				20000000000000000000002C /* ShortcutRecorder.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		700000000000000000000004 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000000000B /* Domain */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		70000000000000000000000B /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				20000000000000000000000B /* LoginItemStatus.swift */,
+				20000000000000000000000C /* LoginItemServicing.swift */,
+				200000000000000000000024 /* AutomaticLoginItemRegistrationStoring.swift */,
+				200000000000000000000027 /* GlobalHotKey.swift */,
+				200000000000000000000028 /* GlobalHotKeyRegistering.swift */,
+				200000000000000000000029 /* GlobalHotKeyStoring.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		700000000000000000000005 /* Platform */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000000000C /* macOS */,
+			);
+			path = Platform;
+			sourceTree = "<group>";
+		};
+		70000000000000000000000C /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000000000D /* LoginItem */,
+				70000000000000000000000E /* Windowing */,
+				700000000000000000000011 /* GlobalHotKey */,
+				700000000000000000000010 /* Storage */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		70000000000000000000000D /* LoginItem */ = {
+			isa = PBXGroup;
+			children = (
+				20000000000000000000000D /* SMAppServiceLoginItemService.swift */,
+			);
+			path = LoginItem;
+			sourceTree = "<group>";
+		};
+		70000000000000000000000E /* Windowing */ = {
+			isa = PBXGroup;
+			children = (
+				20000000000000000000000E /* WindowAccessor.swift */,
+			);
+			path = Windowing;
+			sourceTree = "<group>";
+		};
+		700000000000000000000011 /* GlobalHotKey */ = {
+			isa = PBXGroup;
+			children = (
+				20000000000000000000002A /* NativeGlobalHotKeyRegistrar.swift */,
+			);
+			path = GlobalHotKey;
+			sourceTree = "<group>";
+		};
+		700000000000000000000010 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000025 /* UserDefaultsAutomaticLoginItemRegistrationStore.swift */,
+				20000000000000000000002B /* UserDefaultsGlobalHotKeyStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		700000000000000000000006 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				20000000000000000000000F /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		700000000000000000000007 /* LongScreenshotTests */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000000000F /* Domain */,
+			);
+			path = LongScreenshotTests;
+			sourceTree = "<group>";
+		};
+		70000000000000000000000F /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000014 /* LoginItemRegistrationPolicyTests.swift */,
+				200000000000000000000015 /* LoginItemStatePresentationTests.swift */,
+				200000000000000000000016 /* SMAppServiceStatusMappingTests.swift */,
+				200000000000000000000017 /* AppEnvironmentTests.swift */,
+				20000000000000000000002D /* GlobalHotKeyServiceTests.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		700000000000000000000008 /* LongScreenshotUITests */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000019 /* LongScreenshotUITests.swift */,
+			);
+			path = LongScreenshotUITests;
+			sourceTree = "<group>";
+		};
+		700000000000000000000009 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000020 /* LongScreenshot.app */,
+				200000000000000000000021 /* LongScreenshotTests.xctest */,
+				200000000000000000000022 /* LongScreenshotUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		500000000000000000000001 /* LongScreenshot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 900000000000000000000001 /* Build configuration list for PBXNativeTarget "LongScreenshot" */;
+			buildPhases = (
+				60000000000000000000000B /* Sources */,
+				600000000000000000000001 /* Frameworks */,
+				600000000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LongScreenshot;
+			productName = LongScreenshot;
+			productReference = 200000000000000000000020 /* LongScreenshot.app */;
+			productType = "com.apple.product-type.application";
+		};
+		500000000000000000000002 /* LongScreenshotTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 900000000000000000000002 /* Build configuration list for PBXNativeTarget "LongScreenshotTests" */;
+			buildPhases = (
+				60000000000000000000000C /* Sources */,
+				600000000000000000000002 /* Frameworks */,
+				600000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				800000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = LongScreenshotTests;
+			productName = LongScreenshotTests;
+			productReference = 200000000000000000000021 /* LongScreenshotTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		500000000000000000000003 /* LongScreenshotUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 900000000000000000000003 /* Build configuration list for PBXNativeTarget "LongScreenshotUITests" */;
+			buildPhases = (
+				60000000000000000000000D /* Sources */,
+				600000000000000000000003 /* Frameworks */,
+				60000000000000000000000A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				800000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = LongScreenshotUITests;
+			productName = LongScreenshotUITests;
+			productReference = 200000000000000000000022 /* LongScreenshotUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		400000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				ORGANIZATIONNAME = Lingfeng;
+				TargetAttributes = {
+					500000000000000000000001 = {
+						CreatedOnToolsVersion = 2600;
+						LastSwiftMigration = 2600;
+					};
+					500000000000000000000002 = {
+						CreatedOnToolsVersion = 2600;
+						LastSwiftMigration = 2600;
+						TestTargetID = 500000000000000000000001;
+					};
+					500000000000000000000003 = {
+						CreatedOnToolsVersion = 2600;
+						LastSwiftMigration = 2600;
+						TestTargetID = 500000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = 900000000000000000000004 /* Build configuration list for PBXProject "LongScreenshot" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 700000000000000000000001;
+			productRefGroup = 700000000000000000000009 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				500000000000000000000001 /* LongScreenshot */,
+				500000000000000000000002 /* LongScreenshotTests */,
+				500000000000000000000003 /* LongScreenshotUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		600000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10000000000000000000000F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		600000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60000000000000000000000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		60000000000000000000000B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000001 /* LongScreenshotApp.swift in Sources */,
+				100000000000000000000002 /* AppDelegate.swift in Sources */,
+				100000000000000000000003 /* AppEnvironment.swift in Sources */,
+				100000000000000000000004 /* AppRouter.swift in Sources */,
+				100000000000000000000005 /* HomeView.swift in Sources */,
+				100000000000000000000006 /* AppStatusCard.swift in Sources */,
+				100000000000000000000007 /* CaptureStatusCard.swift in Sources */,
+				100000000000000000000008 /* LoginItemStatusCard.swift in Sources */,
+				100000000000000000000009 /* LoginItemStatusPresentation.swift in Sources */,
+				10000000000000000000000A /* ShortcutPreviewCard.swift in Sources */,
+				10000000000000000000000B /* LoginItemStatus.swift in Sources */,
+				10000000000000000000000C /* LoginItemServicing.swift in Sources */,
+				10000000000000000000000D /* SMAppServiceLoginItemService.swift in Sources */,
+				10000000000000000000000E /* WindowAccessor.swift in Sources */,
+				10000000000000000000001B /* AutomaticLoginItemRegistrationStoring.swift in Sources */,
+				10000000000000000000001C /* UserDefaultsAutomaticLoginItemRegistrationStore.swift in Sources */,
+				10000000000000000000001D /* GlobalHotKeyService.swift in Sources */,
+				10000000000000000000001E /* GlobalHotKey.swift in Sources */,
+				10000000000000000000001F /* GlobalHotKeyRegistering.swift in Sources */,
+				100000000000000000000020 /* GlobalHotKeyStoring.swift in Sources */,
+				100000000000000000000021 /* NativeGlobalHotKeyRegistrar.swift in Sources */,
+				100000000000000000000022 /* UserDefaultsGlobalHotKeyStore.swift in Sources */,
+				100000000000000000000023 /* ShortcutRecorder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60000000000000000000000C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000014 /* LoginItemRegistrationPolicyTests.swift in Sources */,
+				100000000000000000000015 /* LoginItemStatePresentationTests.swift in Sources */,
+				100000000000000000000016 /* SMAppServiceStatusMappingTests.swift in Sources */,
+				100000000000000000000017 /* AppEnvironmentTests.swift in Sources */,
+				100000000000000000000024 /* GlobalHotKeyServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60000000000000000000000D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000019 /* LongScreenshotUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		800000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 500000000000000000000001 /* LongScreenshot */;
+		};
+		800000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 500000000000000000000001 /* LongScreenshot */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A00000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A00000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.lingfeng.LongScreenshot;
+				PRODUCT_NAME = LongScreenshot;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		A00000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.lingfeng.LongScreenshot;
+				PRODUCT_NAME = LongScreenshot;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		A00000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @loader_path/../Frameworks @loader_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.lingfeng.LongScreenshotTests;
+				PRODUCT_NAME = LongScreenshotTests;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LongScreenshot.app/Contents/MacOS/LongScreenshot";
+			};
+			name = Debug;
+		};
+		A00000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @loader_path/../Frameworks @loader_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.lingfeng.LongScreenshotTests;
+				PRODUCT_NAME = LongScreenshotTests;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LongScreenshot.app/Contents/MacOS/LongScreenshot";
+			};
+			name = Release;
+		};
+		A00000000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @loader_path/../Frameworks @loader_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.lingfeng.LongScreenshotUITests;
+				PRODUCT_NAME = LongScreenshotUITests;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = LongScreenshot;
+			};
+			name = Debug;
+		};
+		A00000000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @loader_path/../Frameworks @loader_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.lingfeng.LongScreenshotUITests;
+				PRODUCT_NAME = LongScreenshotUITests;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = LongScreenshot;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		900000000000000000000001 /* Build configuration list for PBXNativeTarget "LongScreenshot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000003 /* Debug */,
+				A00000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		900000000000000000000002 /* Build configuration list for PBXNativeTarget "LongScreenshotTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000005 /* Debug */,
+				A00000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		900000000000000000000003 /* Build configuration list for PBXNativeTarget "LongScreenshotUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000007 /* Debug */,
+				A00000000000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		900000000000000000000004 /* Build configuration list for PBXProject "LongScreenshot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000001 /* Debug */,
+				A00000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 400000000000000000000001 /* Project object */;
+}

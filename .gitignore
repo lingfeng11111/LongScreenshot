@@ -1,0 +1,28 @@
+# macOS and Xcode user state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Xcode and local build products
+.derivedData/
+DerivedData/
+build/
+dist/
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager metadata if a future tool creates it
+.build/
+Package.resolved
+
+# Local diagnostics
+*.log
+coverage/
+test-results/
+
+# Internal project documents kept locally and excluded from the public repository
+PROJECT_ARCHITECTURE.md
+PROJECT_CONSTRAINTS.md
+IMPLEMENTATION_PLAN.md
+CHANGELOG.md
+.codex/
