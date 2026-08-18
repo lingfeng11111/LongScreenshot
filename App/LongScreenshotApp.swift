@@ -9,13 +9,44 @@ struct LongScreenshotApp: App {
     private var environment: AppEnvironment
 
     init() {
-        let isUITestLaunch = ProcessInfo.processInfo.arguments.contains("--ui-testing")
+        let arguments = ProcessInfo.processInfo.arguments
+        let launchMode = LongScreenshotLaunchMode(arguments: arguments)
+        let isUITestLaunch = launchMode.isUITestLaunch
+        let selectionPresenter: SelectionOverlayPresenting? =
+            arguments.contains("--ui-testing-selection-result")
+            ? UITestSelectionOverlayPresenter()
+            : nil
+        let waitingPresenter: WaitingForScrollPresenting? =
+            arguments.contains("--ui-testing-selection-result")
+            ? UITestWaitingForScrollPresenter()
+            : nil
+        let screenRecordingAuthorizationClient: ScreenRecordingAuthorizationClient?
+        let screenRecordingAuthorizationRequestHistory: ScreenRecordingAuthorizationRequestHistoryStoring?
+        if isUITestLaunch {
+            let scenario = ScreenRecordingAuthorizationUITestScenario(arguments: arguments)
+            screenRecordingAuthorizationClient =
+                UITestScreenRecordingAuthorizationClient(scenario: scenario)
+            screenRecordingAuthorizationRequestHistory =
+                UITestScreenRecordingAuthorizationRequestHistory(scenario: scenario)
+        } else {
+            screenRecordingAuthorizationClient = nil
+            screenRecordingAuthorizationRequestHistory = nil
+        }
+        let globalHotKeyStore: GlobalHotKeyStoring? = isUITestLaunch
+            ? UITestGlobalHotKeyStore()
+            : nil
         _environment = State(
             wrappedValue: AppEnvironment(
                 loginItemService: SMAppServiceLoginItemService(),
                 registrationStore: UserDefaultsAutomaticLoginItemRegistrationStore(),
-                automaticallyRegisterLoginItem: !isUITestLaunch,
-                automaticallyRegisterGlobalHotKey: !isUITestLaunch
+                automaticallyRegisterLoginItem: launchMode.automaticallyRegisterLoginItem,
+                globalHotKeyStore: globalHotKeyStore,
+                automaticallyRegisterGlobalHotKey: launchMode.automaticallyRegisterGlobalHotKey,
+                selectionPresenter: selectionPresenter,
+                waitingPresenter: waitingPresenter,
+                screenRecordingAuthorizationClient: screenRecordingAuthorizationClient,
+                screenRecordingAuthorizationRequestHistory: screenRecordingAuthorizationRequestHistory,
+                isUITestLaunch: isUITestLaunch
             )
         )
     }
@@ -28,7 +59,7 @@ struct LongScreenshotApp: App {
             .environment(environment)
             .onAppear {
                 appDelegate.installTerminationHandler {
-                    environment.globalHotKeyService.stop()
+                    environment.stop()
                 }
             }
         }

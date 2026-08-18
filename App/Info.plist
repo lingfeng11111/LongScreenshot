@@ -22,6 +22,8 @@
 	<true/>
 	<key>NSHighResolutionCapable</key>
 	<true/>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>LongScreenshot uses screen recording access to capture the screen region you select and create a long screenshot.</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
 </dict>

@@ -44,6 +44,35 @@
 		100000000000000000000023 /* ShortcutRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002C /* ShortcutRecorder.swift */; };
 		100000000000000000000024 /* GlobalHotKeyServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002D /* GlobalHotKeyServiceTests.swift */; };
 		100000000000000000000025 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002E /* Carbon.framework */; };
+		100000000000000000000026 /* ScreenSelection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000002F /* ScreenSelection.swift */; };
+		100000000000000000000027 /* SelectionOverlayPresenting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000030 /* SelectionOverlayPresenting.swift */; };
+		100000000000000000000028 /* SelectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000031 /* SelectionService.swift */; };
+		100000000000000000000029 /* NSScreenSnapshotProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000032 /* NSScreenSnapshotProvider.swift */; };
+		10000000000000000000002A /* SelectionOverlayPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000033 /* SelectionOverlayPanel.swift */; };
+		10000000000000000000002B /* NativeSelectionOverlayPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000034 /* NativeSelectionOverlayPresenter.swift */; };
+		10000000000000000000002C /* UITestSelectionOverlayPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000035 /* UITestSelectionOverlayPresenter.swift */; };
+		10000000000000000000002D /* ScreenSelectionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000036 /* ScreenSelectionTests.swift */; };
+		10000000000000000000002E /* SelectionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000037 /* SelectionServiceTests.swift */; };
+		10000000000000000000002F /* NativeSelectionOverlayPresenterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000038 /* NativeSelectionOverlayPresenterTests.swift */; };
+		100000000000000000000030 /* WaitingForScrollFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000039 /* WaitingForScrollFeedback.swift */; };
+		100000000000000000000031 /* CaptureExclusionWindowProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000003A /* CaptureExclusionWindowProviding.swift */; };
+		100000000000000000000032 /* WaitingForScrollPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000003B /* WaitingForScrollPanel.swift */; };
+		100000000000000000000033 /* NativeWaitingForScrollPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000003C /* NativeWaitingForScrollPresenter.swift */; };
+		100000000000000000000034 /* UITestWaitingForScrollPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000003D /* UITestWaitingForScrollPresenter.swift */; };
+		100000000000000000000035 /* WaitingForScrollFeedbackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000003E /* WaitingForScrollFeedbackTests.swift */; };
+		100000000000000000000036 /* NativeWaitingForScrollPresenterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000003F /* NativeWaitingForScrollPresenterTests.swift */; };
+		100000000000000000000037 /* ScreenRecordingAuthorization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000040 /* ScreenRecordingAuthorization.swift */; };
+		100000000000000000000038 /* ScreenRecordingAuthorizationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000041 /* ScreenRecordingAuthorizationService.swift */; };
+		100000000000000000000039 /* NativeScreenRecordingAuthorizationClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000042 /* NativeScreenRecordingAuthorizationClient.swift */; };
+		10000000000000000000003A /* UserDefaultsScreenRecordingAuthorizationRequestHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000043 /* UserDefaultsScreenRecordingAuthorizationRequestHistory.swift */; };
+		10000000000000000000003B /* UITestScreenRecordingAuthorizationFakes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000044 /* UITestScreenRecordingAuthorizationFakes.swift */; };
+		10000000000000000000003C /* ScreenRecordingAuthorizationPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000045 /* ScreenRecordingAuthorizationPresentation.swift */; };
+		10000000000000000000003D /* ScreenRecordingAuthorizationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000046 /* ScreenRecordingAuthorizationCard.swift */; };
+		10000000000000000000003E /* ScreenRecordingAuthorizationServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000047 /* ScreenRecordingAuthorizationServiceTests.swift */; };
+		10000000000000000000003F /* ScreenRecordingAuthorizationPresentationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000048 /* ScreenRecordingAuthorizationPresentationTests.swift */; };
+		100000000000000000000040 /* LongScreenshotLaunchMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000049 /* LongScreenshotLaunchMode.swift */; };
+		100000000000000000000041 /* UITestGlobalHotKeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000004A /* UITestGlobalHotKeyStore.swift */; };
+		100000000000000000000042 /* LongScreenshotLaunchModeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000004B /* LongScreenshotLaunchModeTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -104,6 +133,35 @@
 		20000000000000000000002C /* ShortcutRecorder.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ShortcutRecorder.swift; sourceTree = "<group>"; };
 		20000000000000000000002D /* GlobalHotKeyServiceTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyServiceTests.swift; sourceTree = "<group>"; };
 		20000000000000000000002E /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		20000000000000000000002F /* ScreenSelection.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ScreenSelection.swift; sourceTree = "<group>"; };
+		200000000000000000000030 /* SelectionOverlayPresenting.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SelectionOverlayPresenting.swift; sourceTree = "<group>"; };
+		200000000000000000000031 /* SelectionService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SelectionService.swift; sourceTree = "<group>"; };
+		200000000000000000000032 /* NSScreenSnapshotProvider.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NSScreenSnapshotProvider.swift; sourceTree = "<group>"; };
+		200000000000000000000033 /* SelectionOverlayPanel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SelectionOverlayPanel.swift; sourceTree = "<group>"; };
+		200000000000000000000034 /* NativeSelectionOverlayPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NativeSelectionOverlayPresenter.swift; sourceTree = "<group>"; };
+		200000000000000000000035 /* UITestSelectionOverlayPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UITestSelectionOverlayPresenter.swift; sourceTree = "<group>"; };
+		200000000000000000000036 /* ScreenSelectionTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ScreenSelectionTests.swift; sourceTree = "<group>"; };
+		200000000000000000000037 /* SelectionServiceTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SelectionServiceTests.swift; sourceTree = "<group>"; };
+		200000000000000000000038 /* NativeSelectionOverlayPresenterTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NativeSelectionOverlayPresenterTests.swift; sourceTree = "<group>"; };
+		200000000000000000000039 /* WaitingForScrollFeedback.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WaitingForScrollFeedback.swift; sourceTree = "<group>"; };
+		20000000000000000000003A /* CaptureExclusionWindowProviding.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CaptureExclusionWindowProviding.swift; sourceTree = "<group>"; };
+		20000000000000000000003B /* WaitingForScrollPanel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WaitingForScrollPanel.swift; sourceTree = "<group>"; };
+		20000000000000000000003C /* NativeWaitingForScrollPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NativeWaitingForScrollPresenter.swift; sourceTree = "<group>"; };
+		20000000000000000000003D /* UITestWaitingForScrollPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UITestWaitingForScrollPresenter.swift; sourceTree = "<group>"; };
+		20000000000000000000003E /* WaitingForScrollFeedbackTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WaitingForScrollFeedbackTests.swift; sourceTree = "<group>"; };
+		20000000000000000000003F /* NativeWaitingForScrollPresenterTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NativeWaitingForScrollPresenterTests.swift; sourceTree = "<group>"; };
+		200000000000000000000040 /* ScreenRecordingAuthorization.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ScreenRecordingAuthorization.swift; sourceTree = "<group>"; };
+		200000000000000000000041 /* ScreenRecordingAuthorizationService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ScreenRecordingAuthorizationService.swift; sourceTree = "<group>"; };
+		200000000000000000000042 /* NativeScreenRecordingAuthorizationClient.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NativeScreenRecordingAuthorizationClient.swift; sourceTree = "<group>"; };
+		200000000000000000000043 /* UserDefaultsScreenRecordingAuthorizationRequestHistory.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserDefaultsScreenRecordingAuthorizationRequestHistory.swift; sourceTree = "<group>"; };
+		200000000000000000000044 /* UITestScreenRecordingAuthorizationFakes.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UITestScreenRecordingAuthorizationFakes.swift; sourceTree = "<group>"; };
+		200000000000000000000045 /* ScreenRecordingAuthorizationPresentation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ScreenRecordingAuthorizationPresentation.swift; sourceTree = "<group>"; };
+		200000000000000000000046 /* ScreenRecordingAuthorizationCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ScreenRecordingAuthorizationCard.swift; sourceTree = "<group>"; };
+		200000000000000000000047 /* ScreenRecordingAuthorizationServiceTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ScreenRecordingAuthorizationServiceTests.swift; sourceTree = "<group>"; };
+		200000000000000000000048 /* ScreenRecordingAuthorizationPresentationTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ScreenRecordingAuthorizationPresentationTests.swift; sourceTree = "<group>"; };
+		200000000000000000000049 /* LongScreenshotLaunchMode.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LongScreenshotLaunchMode.swift; sourceTree = "<group>"; };
+		20000000000000000000004A /* UITestGlobalHotKeyStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UITestGlobalHotKeyStore.swift; sourceTree = "<group>"; };
+		20000000000000000000004B /* LongScreenshotLaunchModeTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LongScreenshotLaunchModeTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -155,14 +213,26 @@
 		700000000000000000000002 /* App */ = {
 			isa = PBXGroup;
 			children = (
+				700000000000000000000012 /* Selection */,
 				200000000000000000000001 /* LongScreenshotApp.swift */,
 				200000000000000000000002 /* AppDelegate.swift */,
 				200000000000000000000003 /* AppEnvironment.swift */,
 				200000000000000000000004 /* AppRouter.swift */,
+				200000000000000000000049 /* LongScreenshotLaunchMode.swift */,
+				200000000000000000000041 /* ScreenRecordingAuthorizationService.swift */,
 				200000000000000000000026 /* GlobalHotKeyService.swift */,
 				200000000000000000000023 /* Info.plist */,
 			);
 			path = App;
+			sourceTree = "<group>";
+		};
+		700000000000000000000012 /* Selection */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000030 /* SelectionOverlayPresenting.swift */,
+				200000000000000000000031 /* SelectionService.swift */,
+			);
+			path = Selection;
 			sourceTree = "<group>";
 		};
 		700000000000000000000003 /* Features */ = {
@@ -183,6 +253,8 @@
 				200000000000000000000009 /* LoginItemStatusPresentation.swift */,
 				20000000000000000000000A /* ShortcutPreviewCard.swift */,
 				20000000000000000000002C /* ShortcutRecorder.swift */,
+				200000000000000000000045 /* ScreenRecordingAuthorizationPresentation.swift */,
+				200000000000000000000046 /* ScreenRecordingAuthorizationCard.swift */,
 			);
 			path = Home;
 			sourceTree = "<group>";
@@ -198,14 +270,25 @@
 		70000000000000000000000B /* Domain */ = {
 			isa = PBXGroup;
 			children = (
+				700000000000000000000013 /* Selection */,
 				20000000000000000000000B /* LoginItemStatus.swift */,
 				20000000000000000000000C /* LoginItemServicing.swift */,
 				200000000000000000000024 /* AutomaticLoginItemRegistrationStoring.swift */,
 				200000000000000000000027 /* GlobalHotKey.swift */,
 				200000000000000000000028 /* GlobalHotKeyRegistering.swift */,
 				200000000000000000000029 /* GlobalHotKeyStoring.swift */,
+				200000000000000000000040 /* ScreenRecordingAuthorization.swift */,
 			);
 			path = Domain;
+			sourceTree = "<group>";
+		};
+		700000000000000000000013 /* Selection */ = {
+			isa = PBXGroup;
+			children = (
+				20000000000000000000002F /* ScreenSelection.swift */,
+				200000000000000000000039 /* WaitingForScrollFeedback.swift */,
+			);
+			path = Selection;
 			sourceTree = "<group>";
 		};
 		700000000000000000000005 /* Platform */ = {
@@ -219,12 +302,39 @@
 		70000000000000000000000C /* macOS */ = {
 			isa = PBXGroup;
 			children = (
+				700000000000000000000014 /* Selection */,
+				700000000000000000000015 /* ScreenRecording */,
 				70000000000000000000000D /* LoginItem */,
 				70000000000000000000000E /* Windowing */,
 				700000000000000000000011 /* GlobalHotKey */,
 				700000000000000000000010 /* Storage */,
 			);
 			path = macOS;
+			sourceTree = "<group>";
+		};
+		700000000000000000000014 /* Selection */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000032 /* NSScreenSnapshotProvider.swift */,
+				200000000000000000000033 /* SelectionOverlayPanel.swift */,
+				200000000000000000000034 /* NativeSelectionOverlayPresenter.swift */,
+				200000000000000000000035 /* UITestSelectionOverlayPresenter.swift */,
+				20000000000000000000003A /* CaptureExclusionWindowProviding.swift */,
+				20000000000000000000003B /* WaitingForScrollPanel.swift */,
+				20000000000000000000003C /* NativeWaitingForScrollPresenter.swift */,
+				20000000000000000000003D /* UITestWaitingForScrollPresenter.swift */,
+			);
+			path = Selection;
+			sourceTree = "<group>";
+		};
+		700000000000000000000015 /* ScreenRecording */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000042 /* NativeScreenRecordingAuthorizationClient.swift */,
+				200000000000000000000043 /* UserDefaultsScreenRecordingAuthorizationRequestHistory.swift */,
+				200000000000000000000044 /* UITestScreenRecordingAuthorizationFakes.swift */,
+			);
+			path = ScreenRecording;
 			sourceTree = "<group>";
 		};
 		70000000000000000000000D /* LoginItem */ = {
@@ -247,6 +357,7 @@
 			isa = PBXGroup;
 			children = (
 				20000000000000000000002A /* NativeGlobalHotKeyRegistrar.swift */,
+				20000000000000000000004A /* UITestGlobalHotKeyStore.swift */,
 			);
 			path = GlobalHotKey;
 			sourceTree = "<group>";
@@ -284,6 +395,14 @@
 				200000000000000000000016 /* SMAppServiceStatusMappingTests.swift */,
 				200000000000000000000017 /* AppEnvironmentTests.swift */,
 				20000000000000000000002D /* GlobalHotKeyServiceTests.swift */,
+				200000000000000000000036 /* ScreenSelectionTests.swift */,
+				200000000000000000000037 /* SelectionServiceTests.swift */,
+				200000000000000000000038 /* NativeSelectionOverlayPresenterTests.swift */,
+				20000000000000000000003E /* WaitingForScrollFeedbackTests.swift */,
+				20000000000000000000003F /* NativeWaitingForScrollPresenterTests.swift */,
+				200000000000000000000047 /* ScreenRecordingAuthorizationServiceTests.swift */,
+				200000000000000000000048 /* ScreenRecordingAuthorizationPresentationTests.swift */,
+				20000000000000000000004B /* LongScreenshotLaunchModeTests.swift */,
 			);
 			path = Domain;
 			sourceTree = "<group>";
@@ -465,6 +584,27 @@
 				100000000000000000000021 /* NativeGlobalHotKeyRegistrar.swift in Sources */,
 				100000000000000000000022 /* UserDefaultsGlobalHotKeyStore.swift in Sources */,
 				100000000000000000000023 /* ShortcutRecorder.swift in Sources */,
+				100000000000000000000026 /* ScreenSelection.swift in Sources */,
+				100000000000000000000027 /* SelectionOverlayPresenting.swift in Sources */,
+				100000000000000000000028 /* SelectionService.swift in Sources */,
+				100000000000000000000029 /* NSScreenSnapshotProvider.swift in Sources */,
+				10000000000000000000002A /* SelectionOverlayPanel.swift in Sources */,
+				10000000000000000000002B /* NativeSelectionOverlayPresenter.swift in Sources */,
+				10000000000000000000002C /* UITestSelectionOverlayPresenter.swift in Sources */,
+				100000000000000000000030 /* WaitingForScrollFeedback.swift in Sources */,
+				100000000000000000000031 /* CaptureExclusionWindowProviding.swift in Sources */,
+				100000000000000000000032 /* WaitingForScrollPanel.swift in Sources */,
+				100000000000000000000033 /* NativeWaitingForScrollPresenter.swift in Sources */,
+				100000000000000000000034 /* UITestWaitingForScrollPresenter.swift in Sources */,
+				100000000000000000000037 /* ScreenRecordingAuthorization.swift in Sources */,
+				100000000000000000000038 /* ScreenRecordingAuthorizationService.swift in Sources */,
+				100000000000000000000039 /* NativeScreenRecordingAuthorizationClient.swift in Sources */,
+				10000000000000000000003A /* UserDefaultsScreenRecordingAuthorizationRequestHistory.swift in Sources */,
+				10000000000000000000003B /* UITestScreenRecordingAuthorizationFakes.swift in Sources */,
+				10000000000000000000003C /* ScreenRecordingAuthorizationPresentation.swift in Sources */,
+				10000000000000000000003D /* ScreenRecordingAuthorizationCard.swift in Sources */,
+				100000000000000000000040 /* LongScreenshotLaunchMode.swift in Sources */,
+				100000000000000000000041 /* UITestGlobalHotKeyStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -477,6 +617,14 @@
 				100000000000000000000016 /* SMAppServiceStatusMappingTests.swift in Sources */,
 				100000000000000000000017 /* AppEnvironmentTests.swift in Sources */,
 				100000000000000000000024 /* GlobalHotKeyServiceTests.swift in Sources */,
+				10000000000000000000002D /* ScreenSelectionTests.swift in Sources */,
+				10000000000000000000002E /* SelectionServiceTests.swift in Sources */,
+				10000000000000000000002F /* NativeSelectionOverlayPresenterTests.swift in Sources */,
+				100000000000000000000035 /* WaitingForScrollFeedbackTests.swift in Sources */,
+				100000000000000000000036 /* NativeWaitingForScrollPresenterTests.swift in Sources */,
+				10000000000000000000003E /* ScreenRecordingAuthorizationServiceTests.swift in Sources */,
+				10000000000000000000003F /* ScreenRecordingAuthorizationPresentationTests.swift in Sources */,
+				100000000000000000000042 /* LongScreenshotLaunchModeTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

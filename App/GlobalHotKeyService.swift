@@ -23,6 +23,9 @@ final class GlobalHotKeyService {
     private(set) var lastErrorMessage: String?
     private(set) var pendingCleanupRegistrationCount = 0
 
+    @ObservationIgnored
+    var onHotKeyTriggered: (() -> Void)?
+
     private let registrar: GlobalHotKeyRegistering
     private let store: GlobalHotKeyStoring
     private let automaticallyRegister: Bool
@@ -209,6 +212,7 @@ final class GlobalHotKeyService {
         guard didStart, activeRegistrationToken != nil else { return }
         triggerCount += 1
         triggerState = .hotKeyTriggeredWaitingForSelection
+        onHotKeyTriggered?()
     }
 
     private func registerInitialShortcut() {

@@ -13,6 +13,9 @@ final class AppEnvironment {
     private(set) var loginItemState: LoginItemState
     private(set) var settingsErrorMessage: String?
     let globalHotKeyService: GlobalHotKeyService
+    let selectionService: SelectionService
+    let screenRecordingAuthorizationService: ScreenRecordingAuthorizationService
+    let isUITestLaunch: Bool
 
     private let loginItemService: LoginItemServicing
     private let registrationStore: AutomaticLoginItemRegistrationStoring
@@ -34,16 +37,47 @@ final class AppEnvironment {
         automaticallyRegisterLoginItem: Bool = true,
         globalHotKeyRegistrar: GlobalHotKeyRegistering? = nil,
         globalHotKeyStore: GlobalHotKeyStoring? = nil,
-        automaticallyRegisterGlobalHotKey: Bool = false
+        automaticallyRegisterGlobalHotKey: Bool = false,
+        selectionPresenter: SelectionOverlayPresenting? = nil,
+        waitingPresenter: WaitingForScrollPresenting? = nil,
+        screenRecordingAuthorizationClient: ScreenRecordingAuthorizationClient? = nil,
+        screenRecordingAuthorizationRequestHistory: ScreenRecordingAuthorizationRequestHistoryStoring? = nil,
+        isUITestLaunch: Bool = false
     ) {
         self.loginItemService = loginItemService
         self.registrationStore = registrationStore
         self.automaticallyRegisterLoginItem = automaticallyRegisterLoginItem
-        self.globalHotKeyService = GlobalHotKeyService(
+        self.isUITestLaunch = isUITestLaunch
+
+        let createdGlobalHotKeyService = GlobalHotKeyService(
             registrar: globalHotKeyRegistrar ?? NativeGlobalHotKeyRegistrar(),
             store: globalHotKeyStore ?? UserDefaultsGlobalHotKeyStore(),
             automaticallyRegister: automaticallyRegisterGlobalHotKey
         )
+        let createdSelectionService = SelectionService(
+            presenter: selectionPresenter ?? NativeSelectionOverlayPresenter(),
+            waitingPresenter: waitingPresenter ?? NativeWaitingForScrollPresenter(),
+            isUITestLaunch: isUITestLaunch
+        )
+        let createdScreenRecordingAuthorizationService = ScreenRecordingAuthorizationService(
+            client: screenRecordingAuthorizationClient
+                ?? NativeScreenRecordingAuthorizationClient(),
+            requestHistory: screenRecordingAuthorizationRequestHistory
+                ?? UserDefaultsScreenRecordingAuthorizationRequestHistory()
+        )
+        self.globalHotKeyService = createdGlobalHotKeyService
+        self.selectionService = createdSelectionService
+        self.screenRecordingAuthorizationService = createdScreenRecordingAuthorizationService
+        createdGlobalHotKeyService.onHotKeyTriggered = {
+            [weak createdGlobalHotKeyService, weak createdSelectionService] in
+            createdSelectionService?.handleHotKeyTriggered()
+            // SelectionService owns the actual outcome, including a visible
+            // presentation error. The hot-key service only reports the
+            // transient trigger and must not leave that trigger state stale
+            // after the callback returns.
+            createdGlobalHotKeyService?.resetTriggerStatus()
+        }
+
         self.automaticRegistrationAttempted = registrationStore.state.automaticRegistrationAttempted
         self.loginItemState = LoginItemState(status: loginItemService.currentStatus())
     }
@@ -52,6 +86,7 @@ final class AppEnvironment {
         guard !didStart else { return }
         didStart = true
         globalHotKeyService.start()
+        screenRecordingAuthorizationService.start()
         refreshLoginItemStatus()
 
         let persistedState = registrationStore.state
@@ -89,6 +124,11 @@ final class AppEnvironment {
             recordManagedLoginItemStateIfNeeded()
             logger.error("Login item registration failed: \(message, privacy: .public)")
         }
+    }
+
+    func stop() {
+        selectionService.stop()
+        globalHotKeyService.stop()
     }
 
     func refreshLoginItemStatus() {

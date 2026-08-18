@@ -19,7 +19,7 @@ struct ShortcutPreviewCard: View {
                     VStack(alignment: .leading, spacing: 5) {
                         Text(service.shortcutStatusTitle)
                             .font(.headline)
-                        Text("Press this global hotkey to report that selection is next. Screen selection belongs to the next slice.")
+                        Text("Press this global hotkey to select one display. A successful selection only marks the next wait-for-scroll boundary.")
                             .font(.callout)
                             .foregroundStyle(.secondary)
                     }
@@ -40,7 +40,7 @@ struct ShortcutPreviewCard: View {
                 }
 
                 if isRecording {
-                    Text("Press a supported number key with Command, Option, or Control. Shift is optional; Esc cancels.")
+                    Text("Press a supported number key with Command, Option, or Control. Shift is optional; Esc cancels recording.")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                     ShortcutRecorder(
